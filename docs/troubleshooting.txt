@@ -1,0 +1,11 @@
+Troubleshooting Common Issues
+
+If the system produces hallucinated responses, verify that relevant document chunks are being retrieved correctly.
+
+Reducing chunk size may improve retrieval precision, while increasing chunk size may provide more context.
+
+If response latency is high, consider reducing the number of retrieved chunks or using a lower-latency model.
+
+If the vector database is unavailable, the system should fail gracefully and return an appropriate error message.
+
+Regular monitoring of retrieval quality and model outputs is recommended.

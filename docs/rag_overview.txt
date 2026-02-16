@@ -1,0 +1,11 @@
+Retrieval-Augmented Generation (RAG) Overview
+
+Retrieval-Augmented Generation is a technique that enhances large language models by providing them with external context retrieved from a knowledge base.
+
+In a RAG pipeline, documents are first converted into embeddings and stored in a vector database. When a user submits a query, the query is also embedded and compared against stored document embeddings.
+
+The most relevant document chunks are retrieved and injected into the prompt sent to the language model.
+
+This approach reduces hallucinations and ensures that responses are grounded in factual, up-to-date information.
+
+RAG is particularly useful for enterprise knowledge bases where data changes frequently and explainability is important.

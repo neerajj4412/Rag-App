@@ -1,0 +1,21 @@
+# Core LLM framework
+langchain>=0.1.0
+
+# OpenAI / LLM APIs
+openai>=1.0.0
+
+# Vector database
+faiss-cpu>=1.7.4
+
+# Document loaders
+pypdf>=3.17.0
+
+# Tokenization & text processing
+tiktoken>=0.5.1
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+langchain_huggingface
+sentence_transformers
+langchain_groq

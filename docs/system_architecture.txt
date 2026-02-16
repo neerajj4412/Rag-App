@@ -1,0 +1,19 @@
+System Architecture Overview
+
+The system follows a modular microservices-based architecture designed for scalability and reliability.
+
+The architecture consists of four major components:
+1. Document Ingestion Service
+2. Vector Storage and Retrieval Service
+3. Large Language Model (LLM) Service
+4. API Gateway
+
+The Document Ingestion Service is responsible for loading unstructured documents such as PDFs and text files, cleaning the content, and splitting it into smaller chunks.
+
+The Vector Storage and Retrieval Service converts document chunks into embeddings and stores them in a vector database. It supports semantic similarity search using cosine similarity.
+
+The LLM Service receives user queries along with retrieved contextual information and generates grounded responses.
+
+The API Gateway handles authentication, request routing, and rate limiting.
+
+All components are designed to be independently scalable.

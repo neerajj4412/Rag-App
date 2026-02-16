@@ -1,0 +1,13 @@
+Security Guidelines for GenAI Systems
+
+All GenAI systems must follow strict security and data governance policies.
+
+Sensitive data such as personally identifiable information (PII) must be masked before being sent to external services.
+
+Access to documents should be controlled using role-based access control (RBAC).
+
+The system must protect against prompt injection attacks by sanitizing user input and restricting system prompts.
+
+All user queries and generated responses should be logged for audit and compliance purposes.
+
+Models should be configured to respond with "I don't know" when sufficient context is not available.
